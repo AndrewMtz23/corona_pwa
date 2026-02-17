@@ -1,0 +1,80 @@
+🍺 CORONA FESTIVAL - SISTEMA DE HORARIOS PWA
+==============================================
+
+INSTALACIÓN EN 5 MINUTOS:
+-------------------------
+
+1. CREAR PROYECTO:
+   npx create-next-app@latest corona --typescript --tailwind --eslint
+   cd corona
+
+2. COPIAR ARCHIVOS:
+   Copia todos los archivos de esta carpeta a tu proyecto corona/
+
+3. INSTALAR DEPENDENCIAS:
+   npm install prisma @prisma/client next-pwa lucide-react
+
+4. CONFIGURAR BASE DE DATOS:
+   npx prisma init
+   npx prisma generate
+   npx prisma db push
+
+5. CREAR ICONOS PWA:
+   Debes crear estos archivos en public/:
+   - icon-192x192.png (192x192 pixels)
+   - icon-512x512.png (512x512 pixels)
+   
+   Puedes usar cualquier imagen o crear iconos simples de prueba.
+
+6. EJECUTAR:
+   npm run dev
+
+7. ABRIR EN NAVEGADOR:
+   http://localhost:3000
+
+RUTAS:
+------
+/ ............. Home (selección de rol)
+/admin ........ Panel de administración
+/viewer ....... Vista pública (espectadores)
+/migrate ...... Demo de migración de datos legacy
+
+PATRONES IMPLEMENTADOS:
+-----------------------
+✅ Patrón Mediator (src/lib/mediator.ts)
+   - Valida traslapes de horarios
+   - Centraliza lógica de negocio
+
+✅ Patrón Adapter (src/lib/adapter.ts)
+   - Transforma datos de BD a formato simplificado
+   - Migra datos legacy
+
+CARACTERÍSTICAS:
+----------------
+✅ PWA instalable
+✅ UI oscura tipo festival
+✅ Validación de traslapes
+✅ Transformación de datos
+✅ Roles: Admin y Viewer
+
+TECNOLOGÍAS:
+-----------
+- Next.js 14 (App Router)
+- Prisma ORM + SQLite
+- TypeScript
+- Tailwind CSS
+- next-pwa
+- Lucide React
+
+ESTRUCTURA CLAVE:
+-----------------
+src/lib/mediator.ts ........ Patrón Mediator
+src/lib/adapter.ts ......... Patrón Adapter
+src/components/ ............ Componentes React
+src/app/api/ ............... API Routes
+src/app/admin/ ............. Vista administrador
+src/app/viewer/ ............ Vista espectador
+src/app/migrate/ ........... Demo migración
+prisma/schema.prisma ....... Modelos de BD
+
+¡LISTO! 🚀

@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-black text-white antialiased;
+  }
+
+  * {
+    @apply border-zinc-800;
+  }
+}
+
+/* ... resto del CSS que te di */
